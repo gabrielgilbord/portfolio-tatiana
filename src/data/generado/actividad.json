@@ -1,0 +1,22 @@
+{
+  "gabrielgilbord/naras-craft": {
+    "fecha": "2026-12-15T11:37:54+00:00",
+    "mensaje": "Quita los avisos de tienda de demostración",
+    "url": "https://github.com/gabrielgilbord/naras-craft/commit/e27acc5b858fa87ddd62514255b7b303ceb35f39"
+  },
+  "gabrielgilbord/la-aldea-facturacion": {
+    "fecha": "2026-12-15T11:45:08+00:00",
+    "mensaje": "Publicar la aplicación de facturación",
+    "url": "https://github.com/gabrielgilbord/la-aldea-facturacion/commit/1ab301100e327c18f278d04007b9911632f8884e"
+  },
+  "gabrielgilbord/tracking-envios": {
+    "fecha": "2026-12-15T12:23:49+00:00",
+    "mensaje": "Seguimiento de envíos de demostración",
+    "url": "https://github.com/gabrielgilbord/tracking-envios/commit/d2ae1d38bba4badb54d0ee1792a532d7080d1f9f"
+  },
+  "gabrielgilbord/escuadra": {
+    "fecha": "2026-12-15T12:57:18+00:00",
+    "mensaje": "Escuadra: mini design system con Vue 3, Storybook y Operations Dashboard",
+    "url": "https://github.com/gabrielgilbord/escuadra/commit/c0f7f0e0c4e54b704c9bf49fee1c058da718c1c4"
+  }
+}

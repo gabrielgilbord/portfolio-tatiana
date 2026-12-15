@@ -1,0 +1,78 @@
+# Publica el portfolio en GitHub Pages y lo mantiene al día con los proyectos.
+#
+# Antes de cada publicación:
+#   1. pregunta a GitHub por el último cambio de cada repositorio (npm run sincronizar)
+#   2. vuelve a hacer las capturas de las webs publicadas (npm run capturas)
+#   3. construye la web con la ruta correcta de GitHub Pages
+#
+# Se ejecuta al subir cambios, cada día, a mano desde la pestaña Actions
+# y cuando otro repositorio avisa con un evento «proyecto-actualizado».
+name: Publicar portfolio
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [proyecto-actualizado]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Configurar Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Instalar el navegador para las capturas
+        run: npx playwright install --with-deps chromium
+
+      - name: Actualizar la actividad de los proyectos
+        run: npm run sincronizar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Actualizar las capturas
+        # Si una web no responde, se conserva su captura anterior.
+        run: npm run capturas
+
+      - name: Construir
+        run: npm run build
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+          SITE_URL: ${{ steps.pages.outputs.base_url }}/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4

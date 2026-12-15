@@ -1,0 +1,282 @@
+{
+  "naras-craft/portada": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:25:38.414Z"
+  },
+  "naras-craft/tienda": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:25:41.873Z"
+  },
+  "naras-craft/producto": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:25:45.238Z"
+  },
+  "naras-craft/creadora": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:25:48.767Z"
+  },
+  "naras-craft/movil-portada": {
+    "ancho": 780,
+    "alto": 1688,
+    "anchos": [
+      390,
+      780
+    ],
+    "tipo": "movil",
+    "fecha": "2026-12-15T13:25:51.908Z"
+  },
+  "naras-craft/movil-producto": {
+    "ancho": 780,
+    "alto": 1688,
+    "anchos": [
+      390,
+      780
+    ],
+    "tipo": "movil",
+    "fecha": "2026-12-15T13:25:55.431Z"
+  },
+  "gestor-facturacion/portada": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:25:59.570Z"
+  },
+  "gestor-facturacion/facturas": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:26:05.595Z"
+  },
+  "gestor-facturacion/editor": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:26:10.910Z"
+  },
+  "gestor-facturacion/detalle": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:26:19.171Z"
+  },
+  "gestor-facturacion/clientes": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:26:24.301Z"
+  },
+  "gestor-facturacion/movil-facturas": {
+    "ancho": 780,
+    "alto": 1688,
+    "anchos": [
+      390,
+      780
+    ],
+    "tipo": "movil",
+    "fecha": "2026-12-15T13:26:30.388Z"
+  },
+  "tracking-envios/transito": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:26:35.913Z"
+  },
+  "tracking-envios/retraso": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:26:41.405Z"
+  },
+  "tracking-envios/incidencia": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:26:46.898Z"
+  },
+  "tracking-envios/entregado": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:26:52.344Z"
+  },
+  "tracking-envios/buscador": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:26:55.368Z"
+  },
+  "tracking-envios/movil-retraso": {
+    "ancho": 780,
+    "alto": 1688,
+    "anchos": [
+      390,
+      780
+    ],
+    "tipo": "movil",
+    "fecha": "2026-12-15T13:27:00.784Z"
+  },
+  "tracking-envios/movil-incidencia": {
+    "ancho": 780,
+    "alto": 1688,
+    "anchos": [
+      390,
+      780
+    ],
+    "tipo": "movil",
+    "fecha": "2026-12-15T13:27:06.618Z"
+  },
+  "design-system/operaciones": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:27:10.546Z"
+  },
+  "design-system/operaciones-oscuro": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:27:14.224Z"
+  },
+  "design-system/laboratorio": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:27:17.746Z"
+  },
+  "design-system/storybook": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:27:26.136Z"
+  },
+  "design-system/movil-operaciones": {
+    "ancho": 780,
+    "alto": 1688,
+    "anchos": [
+      390,
+      780
+    ],
+    "tipo": "movil",
+    "fecha": "2026-12-15T13:27:29.768Z"
+  },
+  "mais-style/portada": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:46:26.424Z"
+  },
+  "mais-style/reserva": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:46:45.953Z"
+  },
+  "mais-style/movil-portada": {
+    "ancho": 780,
+    "alto": 1688,
+    "anchos": [
+      390,
+      780
+    ],
+    "tipo": "movil",
+    "fecha": "2026-12-15T13:46:51.399Z"
+  },
+  "mais-style/trabajos": {
+    "ancho": 1440,
+    "alto": 900,
+    "anchos": [
+      720,
+      1440
+    ],
+    "tipo": "escritorio",
+    "fecha": "2026-12-15T13:46:37.031Z"
+  }
+}

@@ -1,0 +1,135 @@
+/*
+ * SISTEMA VISUAL — «Hilván»
+ * Todos los colores, tipografías, tamaños, espacios y tiempos de la web.
+ * Los componentes solo usan estos nombres: cambia un valor aquí y cambia en todas partes.
+ * El porqué de cada decisión está en docs/DIRECCION-VISUAL.md
+ */
+:root {
+  /* ── Paleta base ─────────────────────────────── */
+  --papel: #eef0e8;
+  --papel-hondo: #e2e5da;
+  --blanco: #fbfbf8;
+  --tinta: #1a2a2c;
+  --tinta-suave: #4b5b5c;
+  --hilo: #2b3cc4;
+  --tiza: #e8c547;
+
+  /* ── Usos (lo que leen los componentes) ──────── */
+  --fondo: var(--papel);
+  --superficie: var(--papel-hondo);
+  --marco: var(--blanco);
+  --texto: var(--tinta);
+  --texto-suave: var(--tinta-suave);
+  --accion: var(--hilo);
+  --accion-activa: color-mix(in srgb, var(--hilo) 82%, #000);
+  --sobre-accion: #ffffff;
+  --linea: color-mix(in srgb, var(--tinta) 16%, transparent);
+  --linea-fuerte: color-mix(in srgb, var(--tinta) 42%, transparent);
+  --relieve: color-mix(in srgb, var(--tinta) 12%, transparent);
+  --foco: var(--hilo);
+  --seleccion: color-mix(in srgb, var(--tiza) 70%, var(--papel));
+
+  /* ── Tipografías ─────────────────────────────── */
+  /* Si las cambias, importa las nuevas en src/styles/fuentes.ts */
+  --fuente: 'Bricolage Grotesque Variable', 'Avenir Next', system-ui, sans-serif;
+  --fuente-texto: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
+
+  /* Escala de cuarta mayor (1,25), base 18 px, fluida de 360 a 1440 px */
+  --t-mini: 0.8125rem;
+  --t-apoyo: 0.9375rem;
+  --t-texto: clamp(1.0625rem, 1.03rem + 0.12vw, 1.125rem);
+  --t-4: clamp(1.1875rem, 1.12rem + 0.3vw, 1.375rem);
+  --t-3: clamp(1.375rem, 1.24rem + 0.6vw, 1.75rem);
+  --t-2: clamp(1.75rem, 1.4rem + 1.5vw, 2.75rem);
+  --t-1: clamp(2.25rem, 1.6rem + 2.9vw, 4rem);
+  --t-portada: clamp(2.625rem, 1.45rem + 4.4vw, 5.25rem);
+
+  --interlineado-titular: 0.98;
+  --interlineado-texto: 1.6;
+  --medida: 62ch;
+
+  /* ── Espacios (base 4) ───────────────────────── */
+  --e-1: 0.25rem;
+  --e-2: 0.5rem;
+  --e-3: 0.75rem;
+  --e-4: 1rem;
+  --e-5: 1.5rem;
+  --e-6: 2rem;
+  --e-7: 3rem;
+  --e-8: 4rem;
+  --e-9: 6rem;
+  --e-10: 9rem;
+  --e-seccion: clamp(4.5rem, 3rem + 6vw, 9rem);
+
+  /* ── Rejilla ─────────────────────────────────── */
+  --ancho-max: 82.5rem;
+  --margen: clamp(1.25rem, 0.6rem + 3vw, 4rem);
+  --calle: clamp(1rem, 0.6rem + 1.6vw, 2rem);
+
+  /* ── Bordes ──────────────────────────────────── */
+  --radio-pieza: 2px;
+  --radio-control: 6px;
+  --grosor-hilo: 2px;
+
+  /* ── Movimiento ──────────────────────────────── */
+  --curva-salida: cubic-bezier(0.23, 1, 0.32, 1);
+  --curva-movimiento: cubic-bezier(0.77, 0, 0.175, 1);
+  --curva-cajon: cubic-bezier(0.32, 0.72, 0, 1);
+  --t-presion: 140ms;
+  --t-rapido: 200ms;
+  --t-medio: 260ms;
+  --t-salida: 180ms;
+  --t-hilo: 1600ms;
+
+  /* ── Capas ───────────────────────────────────── */
+  --capa-cabecera: 50;
+  --capa-menu: 60;
+  --capa-saltar: 100;
+
+  --alto-cabecera: 4.25rem;
+}
+
+/*
+ * IDENTIDAD DE CADA PROYECTO
+ * Colores sacados del código de cada proyecto. Se activan con data-proyecto="…".
+ */
+[data-proyecto='naras-craft'] {
+  --p-fondo: #f2bdb5;
+  --p-tinta: #3a2622;
+  --p-acento: #24524e;
+  --p-sobre-acento: #ffffff;
+  --p-fuente: 'Young Serif', Georgia, serif;
+  --p-peso: 400;
+}
+[data-proyecto='gestor-facturacion'] {
+  --p-fondo: #f5dd00;
+  --p-tinta: #17150f;
+  --p-acento: #17150f;
+  --p-sobre-acento: #f6f5f1;
+  --p-fuente: 'Libre Baskerville Variable', Georgia, serif;
+  --p-peso: 400;
+}
+[data-proyecto='tracking-envios'] {
+  --p-fondo: #dce8bf;
+  --p-tinta: #17233f;
+  --p-acento: #143f9e;
+  --p-sobre-acento: #ffffff;
+  --p-fuente: 'Overpass Variable', system-ui, sans-serif;
+  --p-peso: 800;
+}
+[data-proyecto='design-system'] {
+  --p-fondo: #ece6ec;
+  --p-tinta: #221b23;
+  --p-acento: #662656;
+  --p-sobre-acento: #ffffff;
+  --p-fuente: 'Mona Sans Variable', system-ui, sans-serif;
+  --p-peso: 700;
+}
+[data-proyecto='mais-style'] {
+  --p-fondo: #f3dcdd;
+  --p-tinta: #3b2a2e;
+  --p-acento: #8c4a55;
+  --p-sobre-acento: #ffffff;
+  --p-fuente: var(--fuente);
+  --p-peso: 600;
+}
